@@ -1,19 +1,19 @@
 [
     {
       "address": "4f:d1:00:00:00:65",
-      "name": "Daddy Bear"
+      "name": "Daddy Bear (Grand)"
     },
     {
       "address": "4f:bb:00:00:02:0f",
-      "name": "Mummy Bear"
+      "name": "Mummy Bear (Door)"
     },
     {
       "address": "4f:bb:00:00:05:ed",
-      "name": "Baby Bear"
+      "name": "Baby Bear (Chest Nut)"
     },
     {
-        "address": "73:06:00:00:05:ca",
-        "name": "Humphreys Beacon"
+        "address": "74:9c:00:00:09:06",
+        "name": "Tobacco Storage"
       }
   ]
   
